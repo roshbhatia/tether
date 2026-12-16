@@ -12,8 +12,7 @@ import (
 // Version tags the plan output.
 const Version = "tether.plan/v1"
 
-// CommandPlan is orc's CommandPlan shape, so a later orc adapter passes it
-// through unchanged.
+// CommandPlan describes the process to launch and its successful exit codes.
 type CommandPlan struct {
 	Command      []string          `json:"command"`
 	Cwd          *string           `json:"cwd" jsonschema:"nullable"`
